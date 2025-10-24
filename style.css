@@ -1,0 +1,267 @@
+:root {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Lora', serif;
+  --color-bg: #f9f9f6;
+  --color-text: #2c2c2c;
+  --color-accent: #6c7a89;
+  --color-muted: #a0a0a0;
+  --color-border: #e0e0dc;
+  --color-error: #c0392b;
+  --color-success: #27ae60;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* Navigation */
+header {
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.main-nav__list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav__list a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.main-nav__list a:hover {
+  color: var(--color-accent);
+}
+
+/* Profile Page */
+.profile {
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.profile__grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas:
+    "avatar info"
+    "social social"
+    "hobbies dislikes";
+  gap: 2rem;
+}
+
+.profile__avatar {
+  grid-area: avatar;
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.profile__avatar img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.profile__info {
+  grid-area: info;
+}
+
+.profile__name {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.profile__bio {
+  font-size: 1rem;
+  color: var(--color-muted);
+  margin-bottom: 1rem;
+}
+
+.profile__timestamp {
+  font-size: 0.875rem;
+  color: var(--color-accent);
+}
+
+.profile__social {
+  grid-area: social;
+}
+
+.profile__social ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.profile__social a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.profile__social a:hover {
+  border-color: var(--color-accent);
+}
+
+.profile__list {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.profile__list--offset {
+  margin-top: -1rem;
+}
+
+.profile__list h2 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.profile__list ul {
+  padding-left: 1rem;
+  margin: 0;
+}
+
+/* About Page */
+.about {
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.about__block {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.about__block h2 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.about__block--offset {
+  margin-top: -1rem;
+}
+
+.about__block--narrow {
+  max-width: 480px;
+}
+
+/* Contact Page */
+.contact {
+  max-width: 640px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.contact__form {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+
+.contact__form h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.contact__group {
+  margin-bottom: 1.5rem;
+}
+
+.contact__group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.contact__group input,
+.contact__group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  transition: border-color 0.3s ease;
+}
+
+.contact__group input:focus,
+.contact__group textarea:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.contact__error {
+  font-size: 0.875rem;
+  color: var(--color-error);
+  margin-top: 0.25rem;
+}
+
+.contact__submit {
+  background-color: var(--color-accent);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact__submit:hover {
+  background-color: #4e5d6c;
+}
+
+.contact__success {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--color-success);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "avatar"
+      "info"
+      "social"
+      "hobbies"
+      "dislikes";
+  }
+}

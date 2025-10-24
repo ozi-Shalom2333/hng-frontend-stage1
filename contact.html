@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ozioma Okafor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header role="banner">
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="main-nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact">
+    <form id="contact-form" class="contact__form" aria-labelledby="contact-title" novalidate>
+      <h2 id="contact-title">Get in Touch</h2>
+
+      <div class="contact__group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required data-testid="test-contact-name" aria-describedby="name-error" />
+        <div id="name-error" class="contact__error" role="alert" data-testid="test-contact-error-name"></div>
+      </div>
+
+      <div class="contact__group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required data-testid="test-contact-email" aria-describedby="email-error" />
+        <div id="email-error" class="contact__error" role="alert" data-testid="test-contact-error-email"></div>
+      </div>
+
+      <div class="contact__group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" required data-testid="test-contact-subject" aria-describedby="subject-error" />
+        <div id="subject-error" class="contact__error" role="alert" data-testid="test-contact-error-subject"></div>
+      </div>
+
+      <div class="contact__group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" required data-testid="test-contact-message" aria-describedby="message-error"></textarea>
+        <div id="message-error" class="contact__error" role="alert" data-testid="test-contact-error-message"></div>
+      </div>
+
+      <button type="submit" class="contact__submit" data-testid="test-contact-submit">Submit</button>
+      <div id="success" class="contact__success" role="alert" data-testid="test-contact-success"></div>
+    </form>
+  </main>
+
+  <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ozioma Okafor — Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header role="banner">
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="main-nav__list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="profile" data-testid="test-profile-card">
+      <div class="profile__grid">
+        <figure class="profile__avatar">
+          <img src="/1761004431777.Snapchat-315572818.jpg" alt="Ozioma Okafor" data-testid="test-user-avatar" />
+        </figure>
+
+        <section class="profile__info">
+          <h1 class="profile__name" data-testid="test-user-name">Ozioma Okafor</h1>
+          <p class="profile__bio" data-testid="test-user-bio">
+            Passionate frontend developer and aspiring full-stack engineer. I enjoy building accessible and user-friendly interfaces.
+          </p>
+          <p class="profile__timestamp">
+            Current time (ms): <span id="current-time" data-testid="test-user-time"></span>
+          </p>
+        </section>
+
+        <nav class="profile__social" aria-label="Social links" data-testid="test-user-social-links">
+          <ul>
+            <li><a href="https://twitter.com/lex_malcolm" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+            <li><a href="https://github.com/ozi-Shalom2333?tab=stars" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/ozioma-okafor-111006329" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+          </ul>
+        </nav>
+
+        <section class="profile__list">
+          <h2>Hobbies</h2>
+          <ul data-testid="test-user-hobbies">
+            <li>Coding</li>
+            <li>Reading</li>
+            <li>Designing</li>
+          </ul>
+        </section>
+
+        <section class="profile__list profile__list--offset">
+          <h2>Dislikes</h2>
+          <ul data-testid="test-user-dislikes">
+            <li>Procrastination</li>
+            <li>Poor documentation</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
